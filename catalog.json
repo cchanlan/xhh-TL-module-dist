@@ -3005,10 +3005,10 @@
       "dependencyVersions": {
         "shared_account": "2.1.9"
       },
-      "version": "2.1.22",
-      "package": "packages/coin_shop/2.1.22.xhmp",
-      "sha256": "46e191f17b9a852e662c1c778f9ddfe0880561b3183161a2d4b4d909a6716729",
-      "bytes": 80401,
+      "version": "2.1.23",
+      "package": "packages/coin_shop/2.1.23.xhmp",
+      "sha256": "19ebc04095d9c5da468bc05f032943454b8a1b3cba475be4c1cd518726b07311",
+      "bytes": 80528,
       "files": [
         {
           "path": "apps/coinShop.js",
@@ -3017,8 +3017,8 @@
         },
         {
           "path": "resources/coin_shop/app.js",
-          "size": 16301,
-          "sha256": "7409a493f6f2c99698408f42653349b2ac981a8548ece812f24f20a928dac35c"
+          "size": 16557,
+          "sha256": "954863dbf00f7dbe7e555db4dc52d1e6ca5b97674fc262dacf8ef6b9d4770d81"
         },
         {
           "path": "resources/coin_shop/index.html",
@@ -3132,10 +3132,10 @@
         "shared_account": "2.1.9",
         "shared_fonts": "2.1.0-0e53a82b3dea"
       },
-      "version": "2.1.16",
-      "package": "packages/shared_stamina/2.1.16.xhmp",
-      "sha256": "3e05c2e2b6abe17be05eb45bc83efe8ac9ec6340119d8bb5338fede601d8ad19",
-      "bytes": 2031442,
+      "version": "2.1.18",
+      "package": "packages/shared_stamina/2.1.18.xhmp",
+      "sha256": "33c642e00d7efd44b27214a2bc2ea001a36fa72ed01f90b06d806ada356b846e",
+      "bytes": 2031905,
       "files": [
         {
           "path": "resources/Tl/Portrait.html",
@@ -3334,8 +3334,8 @@
         },
         {
           "path": "utils/staminaService.js",
-          "size": 89235,
-          "sha256": "b6bed3c93ff85704fd0d8f6b123542bb0ca9eb94420455494d5606a6a5e62f6e"
+          "size": 90531,
+          "sha256": "1e26ecca3fe854541a49941b8c0a50e322d02098f6443a36cf9e78e6a69443ad"
         }
       ]
     },
@@ -3358,11 +3358,11 @@
       "minCoreVersion": "2.1.11",
       "minNodeVersion": "18.17.0",
       "dependencyVersions": {
-        "shared_stamina": "2.1.16"
+        "shared_stamina": "2.1.18"
       },
-      "version": "2.1.14",
-      "package": "packages/expedition_push/2.1.14.xhmp",
-      "sha256": "8dee89e96e83827590e0ac8f36973e8252d06066211c52e956bd88d58d98232e",
+      "version": "2.1.16",
+      "package": "packages/expedition_push/2.1.16.xhmp",
+      "sha256": "d64a2f2a25c8fb0b35d8df5fc1a836a999e518a1c3df692f4d2197bfb2cb13bd",
       "bytes": 12703,
       "files": [
         {
@@ -3780,11 +3780,11 @@
       "minCoreVersion": "2.1.0",
       "minNodeVersion": "18.17.0",
       "dependencyVersions": {
-        "shared_stamina": "2.1.16"
+        "shared_stamina": "2.1.18"
       },
-      "version": "2.1.16",
-      "package": "packages/shared_delivery/2.1.16.xhmp",
-      "sha256": "e5a50ea1d3566eced51021eb042b6e040ff62cf2c2c15c735b75861188f5901b",
+      "version": "2.1.18",
+      "package": "packages/shared_delivery/2.1.18.xhmp",
+      "sha256": "66e998eb1efffdf65226d6aa939efe5c5ef40ec2e6668f1ee114bfcf6a79b962",
       "bytes": 7738,
       "files": [
         {
@@ -3813,17 +3813,17 @@
       "minCoreVersion": "2.1.11",
       "minNodeVersion": "18.17.0",
       "dependencyVersions": {
-        "shared_delivery": "2.1.16"
+        "shared_delivery": "2.1.18"
       },
-      "version": "2.1.17",
-      "package": "packages/resin_push/2.1.17.xhmp",
-      "sha256": "27cb7d1743578c09866f4ef2d0fca87a6aa8ad1b59bf9a32dd65b815a071d37b",
-      "bytes": 13887,
+      "version": "2.1.19",
+      "package": "packages/resin_push/2.1.19.xhmp",
+      "sha256": "5ef358ec5acd133cc0ea76c0c12569bf86a3bb22827f3b6ddd0e3f74470aed38",
+      "bytes": 13685,
       "files": [
         {
           "path": "apps/resinPush.js",
-          "size": 28950,
-          "sha256": "bbddec4c597e3261e7d6fe37a6e2e52c1f3cc7d9daa73328f28a66b40d0200ff"
+          "size": 28566,
+          "sha256": "eafdf833e206faff5b0d06fd473ab6bbdf9b2aced1332fd170a53e2e22472602"
         }
       ]
     },
@@ -3846,11 +3846,11 @@
       "minCoreVersion": "2.1.11",
       "minNodeVersion": "18.17.0",
       "dependencyVersions": {
-        "shared_delivery": "2.1.16"
+        "shared_delivery": "2.1.18"
       },
-      "version": "2.1.17",
-      "package": "packages/resin_timer/2.1.17.xhmp",
-      "sha256": "c308cf5d1666c9c401571429a2587ab12b39abbca06cdf776db322d688ca88f6",
+      "version": "2.1.19",
+      "package": "packages/resin_timer/2.1.19.xhmp",
+      "sha256": "1d46a3f273d303c18e48a728d3ec2ac21225b0bc4ec6135125b6f4a0c4eb5d17",
       "bytes": 22509,
       "files": [
         {
@@ -4396,11 +4396,11 @@
       "minCoreVersion": "2.1.13",
       "minNodeVersion": "18.17.0",
       "dependencyVersions": {
-        "shared_stamina": "2.1.16"
+        "shared_stamina": "2.1.18"
       },
-      "version": "2.1.16",
-      "package": "packages/tl/2.1.16.xhmp",
-      "sha256": "c29862d5f68cc298aae10b36c2f1f91dfd7a131fdf260be66fa78dfff7ea4319",
+      "version": "2.1.18",
+      "package": "packages/tl/2.1.18.xhmp",
+      "sha256": "f2c8c669df5dce2e2895716ee2102efd92f9bbc2d26cfb67bf376f05bfe038cd",
       "bytes": 9322,
       "files": [
         {
@@ -4453,13 +4453,13 @@
       "minCoreVersion": "2.1.0",
       "minNodeVersion": "18.17.0",
       "dependencyVersions": {
-        "tl": "2.1.16",
+        "tl": "2.1.18",
         "shared_sqlite": "2.1.0-b965389ca310"
       },
-      "version": "2.1.16",
-      "package": "packages/waves/2.1.16.xhmp",
-      "sha256": "11624f41085f05fce1bcb5c35f69ffb570ea64b494bdca60f5d79c6845301c20",
-      "bytes": 12819,
+      "version": "2.1.18",
+      "package": "packages/waves/2.1.18.xhmp",
+      "sha256": "a1978f2037ae316b1b1f867a5b534d399bd14f7300e6de5cbe333ff7b08581de",
+      "bytes": 12820,
       "files": [
         {
           "path": "utils/wavesData.js",
